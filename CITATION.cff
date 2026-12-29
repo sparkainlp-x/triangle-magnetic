@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Triangle Magnetic"
+message: "Classical toy simulation, circulation proxy only, breaks kept."
+authors:
+  - family-names: Brisson
+    given-names: Jean-François
+    affiliation: Spark AI NLP
+license: AGPL-3.0-only
